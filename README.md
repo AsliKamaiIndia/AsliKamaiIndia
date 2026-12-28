@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/user-profile-reference.jpg" alt="असली कमाई – Asli Kamai" width="400">
+  <img src="images/asli-kamai-logo.jpg" alt="असली कमाई – Asli Kamai" width="400">
 </p>
 
 # असली कमाई – Asli Kamai
